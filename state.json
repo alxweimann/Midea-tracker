@@ -1,5 +1,9 @@
 {
-  "available_keys": [],
+  "available_keys": [
+    "68b4969d8729425a",
+    "a33787da9415f511",
+    "ddeb7b639d944090"
+  ],
   "last_heartbeat_fast": "2026-07-14",
   "last_outage_alert_slow": "2026-07-14",
   "last_outage_alert_fast": "2026-07-09"
